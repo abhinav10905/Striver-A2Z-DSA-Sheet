@@ -5,3 +5,22 @@ Given one meeting room and N meetings represented by two arrays, start and end, 
 **CONSTRAINTS**
 1 <= N <= 105
 0 <= start[i] < end[i] <= 105
+
+**CODE**
+class Solution:
+    def maxMeetings(self, start, end):
+        #your code goes here
+        l=[]
+        for i in range (0,len(end)):
+            a=[start[i],end[i]]
+            l.append(a)
+        l.sort()
+        c=0
+        nd=0
+        for i in l:
+            if i[0]>nd:
+                c+=1
+                nd=i[1]
+            if i[1]<nd:
+                nd=i[1]
+        return c
