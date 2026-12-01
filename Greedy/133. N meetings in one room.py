@@ -24,3 +24,8 @@ class Solution:
             if i[1]<nd:
                 nd=i[1]
         return c
+
+**ABOUT MY CODE**
+Time:- O(nlog(n))
+Space:- O(n)
+Approach:- Greedy
