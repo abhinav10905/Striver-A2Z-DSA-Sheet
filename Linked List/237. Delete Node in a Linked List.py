@@ -12,3 +12,9 @@ Custom testing:
 For the input, you should provide the entire linked list head and the node to be given node. node should not be the last node of the list and should be an actual node in the list.
 We will build the linked list and pass the node to your function.
 The output will be the entire list after calling your function.
+
+**CONSTRAINTS**
+The number of the nodes in the given list is in the range [2, 1000].
+-1000 <= Node.val <= 1000
+The value of each node in the list is unique.
+The node to be deleted is in the list and is not a tail node.
