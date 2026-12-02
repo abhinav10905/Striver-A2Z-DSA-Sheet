@@ -34,3 +34,7 @@ class Solution:
         """
         node.val,node.next=node.next.val,node.next.next
         
+**ABOUT MY CODE**
+Time:- O(1)
+Space:- O(1)
+Approach:- Linked List
