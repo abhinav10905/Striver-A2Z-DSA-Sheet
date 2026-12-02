@@ -24,3 +24,8 @@ class Solution:
         new_node=ListNode(X)
         new_node.next=head
         return new_node
+
+**ABOUT MY CODE**
+Time:- O(1)
+Space:- O(1)
+Approach:- Linked List
