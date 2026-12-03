@@ -22,4 +22,7 @@ class Solution:
             cur=cur.next
         return l[len(l)//2]
         
-        
+**ABOUT MY CODE**
+Time:- O(n)
+Space:- O(n)
+Approach:- Linked List        
