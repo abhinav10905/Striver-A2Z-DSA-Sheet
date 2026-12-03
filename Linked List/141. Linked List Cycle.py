@@ -27,3 +27,8 @@ class Solution:
             if a==b:
                 return True
         return False
+
+**ABOUT MY CODE**
+Time:- O(n)
+Space:- O(1)
+Approach:- Linked List
