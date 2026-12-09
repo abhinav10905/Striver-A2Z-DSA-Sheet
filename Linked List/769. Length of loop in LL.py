@@ -31,3 +31,8 @@ class Solution:
                     cur=cur.next
                 return c
         return 0
+
+**ABOUT MY CODE**
+Time:- O(n)
+Space:- O(1)
+Approach:- Linked List
