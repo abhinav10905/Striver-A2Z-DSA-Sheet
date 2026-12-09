@@ -32,3 +32,7 @@ class Solution:
                 return b
         return None
         
+**ABOUT MY CODE**
+Time:- O(n)
+Space:- O(1)
+Approach:- Linked List
