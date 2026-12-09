@@ -1,1 +1,5 @@
-
+**QUESTION**
+769. Length of loop in LL
+Given the head of a singly linked list, find the length of the loop in the linked list if it exists. Return the length of the loop if it exists; otherwise, return 0.
+A loop exists in a linked list if some node in the list can be reached again by continuously following the next pointer. Internally, pos is used to denote the index (0-based) of the node from where the loop starts.
+Note that pos is not passed as a parameter.
