@@ -8,3 +8,26 @@ Note that pos is not passed as a parameter.
 0 <= number of nodes in the cycle <= 105
 0 <= ListNode.val <= 104
 pos is -1 or a valid index in the linked list
+
+**CODE**
+# Definition of singly linked list:
+# class ListNode:
+#     def __init__(self, val=0, next=None):
+#         self.val = val
+#         self.next = next
+
+class Solution:
+    def findLengthOfLoop(self, head):
+        slow=head
+        fast=head
+        c=1
+        while fast and fast.next:
+            fast=fast.next.next
+            slow=slow.next
+            if fast==slow:
+                cur=slow.next
+                while slow!=cur:
+                    c+=1
+                    cur=cur.next
+                return c
+        return 0
