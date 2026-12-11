@@ -5,3 +5,26 @@ Given the head of a singly linked list, return true if it is a palindrome or fal
 **CONSTRAINTS**
 The number of nodes in the list is in the range [1, 105].
 0 <= Node.val <= 9
+
+**CODE**
+# Definition for singly-linked list.
+# class ListNode:
+#     def __init__(self, val=0, next=None):
+#         self.val = val
+#         self.next = next
+class Solution:
+    def isPalindrome(self, head: ListNode | None) -> bool:
+        l=[]
+        node=head
+        while node:
+            l.append(node.val)
+            node=node.next
+        i=0
+        j=len(l)-1
+        while i<=j:
+            if l[i]==l[j]:
+                i+=1
+                j-=1
+            else:
+                return False
+        return True
