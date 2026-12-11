@@ -28,3 +28,8 @@ class Solution:
             else:
                 return False
         return True
+
+**ABOUT MY CODE**
+Time:- O(n)
+Space:- O(n)
+Approach:- Linked List, Array
