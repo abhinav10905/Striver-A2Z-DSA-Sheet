@@ -26,3 +26,8 @@ class Solution:
         head=head.next
         head.prev=None
         return head
+
+**ABOUT MY CODE**
+Time:- O(1)
+Space:- O(1)
+Approach:- Linked List
