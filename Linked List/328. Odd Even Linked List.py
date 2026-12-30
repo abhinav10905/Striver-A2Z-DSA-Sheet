@@ -25,4 +25,7 @@ class Solution:
         odd.next = even_head    
         return head
 
-  
+**ABOUT MY CODE**
+Time:- O(n)
+Space:- O(1)
+Approach:- Linked List
