@@ -43,3 +43,8 @@ class Solution:
                 if i.next:
                     i=i.next
         return l
+
+**ABOUT MY CODE**
+Time:- O(n)
+Space:- O(1)
+Approach:- Linked List
