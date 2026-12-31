@@ -28,3 +28,8 @@ class Solution:
                     cur.next.prev=cur.prev
             cur=cur.next
         return head
+
+**ABOUT MY CODE**
+Time:- O(n)
+Space:- O(1)
+Approach:- Linked List
